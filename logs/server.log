@@ -1,0 +1,18 @@
+[2026-05-24 19:23:23,791] [INFO] Server started on 127.0.0.1:9000 (rate_limit=10.0)
+[2026-05-24 19:24:57,159] [INFO] CONNECTION | ip=127.0.0.1 | [REDACTED-KEY-MATERIAL] | event=connected
+[2026-05-24 19:24:57,178] [DEBUG] Transport key derived for session [REDACTED-KEY-MATERIAL]
+[2026-05-24 19:24:57,218] [ERROR] Unhandled error for [REDACTED-KEY-MATERIAL]:
+Traceback (most recent call last):
+  File "C:\Users\syedh\OneDrive\Desktop\low_pror_files\in5ternship project\syntexlab\project 2\server\server.py", line 168, in handle_client
+    await self.perform_handshake(session)
+  File "C:\Users\syedh\OneDrive\Desktop\low_pror_files\in5ternship project\syntexlab\project 2\server\server.py", line 246, in perform_handshake
+    auth_inner: dict = await self._receive_encrypted(session)
+  File "C:\Users\syedh\OneDrive\Desktop\low_pror_files\in5ternship project\syntexlab\project 2\server\server.py", line 531, in _receive_encrypted
+    ciphertext: bytes = base64.b64decode(envelope['data'])
+  File "C:\Users\syedh\AppData\Local\Programs\Python\Python310\lib\base64.py", line 80, in b64decode
+    s = _bytes_from_decode_data(s)
+  File "C:\Users\syedh\AppData\Local\Programs\Python\Python310\lib\base64.py", line 45, in _bytes_from_decode_data
+    raise TypeError("argument should be a bytes-like object or ASCII "
+TypeError: argument should be a bytes-like object or ASCII string, not 'dict'
+
+[2026-05-24 19:24:57,219] [INFO] CONNECTION | ip=127.0.0.1 | [REDACTED-KEY-MATERIAL] | event=disconnected

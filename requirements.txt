@@ -1,0 +1,10 @@
+# Syntexchub Encrypted Chat System - Dependencies
+# ================================================
+# Core cryptography library (X25519 ECDH, AES-256-GCM, HKDF)
+cryptography>=42.0.0
+
+# Rich terminal UI framework
+rich>=13.7.0
+
+# Cross-platform colored terminal output
+colorama>=0.4.6
